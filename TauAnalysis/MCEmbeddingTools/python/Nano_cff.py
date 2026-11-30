@@ -15,6 +15,7 @@ cmsDriver.py \
 	--scenario pp \
 	--eventcontent TauEmbeddingNANOAOD \
 	--datatier NANOAODSIM \
+    --procModifiers tau_embedding_merging \
 	--era ... \
     --conditions ... \
     --filein ... \

@@ -80,7 +80,7 @@ MuMuForEmbeddingSelector::MuMuForEmbeddingSelector(const edm::ParameterSet &iCon
   // now do what ever other initialization is needed
 }
 
-// 
+//
 // member functions
 //
 
